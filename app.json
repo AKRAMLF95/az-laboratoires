@@ -1,37 +1,27 @@
 {
   "expo": {
-    "name": "azlaboratoires",
-    "slug": "expo-template-blank",
+    "name": "AZ Laboratoires",
+    "slug": "az-laboratoires",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#1565C0"
     },
     "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      "package": "com.azlabo.mobile"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "expo-secure-store"
-    ],
     "extra": {
       "eas": {
-        "projectId": "076a2dcd-8204-40da-a86f-343ede52f075"
+        "projectId": "2ebf2c19-b6bb-4ed3-a324-793f42d958c4"
       }
-    }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2ebf2c19-b6bb-4ed3-a324-793f42d958c4"
+    },
+    "ios": {}
   }
 }
